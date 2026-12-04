@@ -1,11 +1,32 @@
 import styled from "@emotion/styled";
 import React from "react";
+import { Navigate, useNavigate } from "react-router-dom";
+import { UserAPI } from "../../API/Api";
 
 export default function MainHeader() {
+  const navigate = useNavigate();
+
+  const GoMypage = async () => {
+    //네비게이션 위치
+    try {
+      const UserData = await UserAPI();
+      if (UserData) {
+        navigate("/my");
+      }
+    } catch (none) {
+      alert("로그인 해주세요");
+      navigate("/login");
+    }
+  };
+
   return (
     <Wrapper>
-      <img src="/src/assets/Logo.svg" alt="로고" />
-      <img src="/src/assets/person.svg" alt="마이페이지" />
+      <Btn>
+        <img src="/src/assets/Logo.svg" alt="로고" />
+      </Btn>
+      <Btn onClick={GoMypage}>
+        <img src="/src/assets/person.svg" alt="마이페이지" />
+      </Btn>
     </Wrapper>
   );
 }
@@ -27,4 +48,9 @@ const Wrapper = styled.div`
   top: 0;
   left: 0;
   right: 0;
+`;
+
+const Btn = styled.button`
+  background-color: rgba(0, 0, 0, 0);
+  border: none;
 `;
