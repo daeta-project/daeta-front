@@ -1,10 +1,10 @@
 import styled from "@emotion/styled";
-import Logoimg from "../assets/Logo.svg";
+import LogoUrl from "../assets/Logo.svg";
 
 export default function Landing() {
   return (
     <Wrapper>
-      <Logoimg />
+      <Logo src={LogoUrl} />
       <Text>놀면서 배우는</Text>
       <Text>AI 챗봇 플랫폼</Text>
     </Wrapper>
@@ -25,3 +25,5 @@ const Text = styled.p`
   font-weight: 700;
   color: #fff;
 `;
+
+const Logo = styled.img``;
