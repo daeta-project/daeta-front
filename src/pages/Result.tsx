@@ -37,6 +37,7 @@ const Main = styled.div`
   box-sizing: border-box;
   display: flex;
   flex-direction: column;
+  align-items: center;
   gap: 28px;
 `;
 

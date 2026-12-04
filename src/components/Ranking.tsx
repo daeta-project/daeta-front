@@ -1,5 +1,6 @@
 import styled from "@emotion/styled";
 import MiniProfile from "./MiniProfile";
+import CrownUrl from "../assets/crown.svg";
 
 export default function Ranking() {
   return (
@@ -13,7 +14,7 @@ export default function Ranking() {
         $namesize={14}
       />
       <First>
-        <Crown src="/src/assets/crown.svg" alt="" />
+        <Crown src={CrownUrl} alt="" />
         <MiniProfile
           ImgSrc="/src/assets/Logo.svg"
           name="ㄱㄴㄷ 선생님"
@@ -36,7 +37,6 @@ export default function Ranking() {
 }
 
 const Wrap = styled.div`
-  margin: 0 17px;
   display: flex;
   flex-direction: row;
   align-items: end;
