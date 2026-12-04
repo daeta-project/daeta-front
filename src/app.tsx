@@ -12,12 +12,12 @@ export default function App() {
     <>
       <Routes>
         <Route path="/" element={<Home />} />
-        <Route path="/Login" element={<Login />} />
-        <Route path="/Test" element={<Test />} />
-        <Route path="/My" element={<My />} />
-        <Route path="/ChatbotProfile" element={<ChatbotProfile />} />
-        <Route path="/Chatroom" element={<Chatroom />} />
-        <Route path="/Result" element={<Result />} />
+        <Route path="/login" element={<Login />} />
+        <Route path="/test" element={<Test />} />
+        <Route path="/my" element={<My />} />
+        <Route path="/chatbotProfile" element={<ChatbotProfile />} />
+        <Route path="/chatroom" element={<Chatroom />} />
+        <Route path="/result" element={<Result />} />
       </Routes>
     </>
   );
