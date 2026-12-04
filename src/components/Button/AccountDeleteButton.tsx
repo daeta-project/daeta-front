@@ -4,7 +4,7 @@ export default function AccountDeleteButton() {
   return (
     <Wrap>
       <img src="/src/assets/Delete.svg" alt="" />
-      <Text>회원탈퇴 하기</Text>
+      <Btn>회원탈퇴 하기</Btn>
     </Wrap>
   );
 }
@@ -22,8 +22,10 @@ const Wrap = styled.div`
   }
 `;
 
-const Text = styled.div`
+const Btn = styled.button`
   font-weight: 700;
   font-size: 24px;
   color: #ed2b2b;
+  background-color: rgba(0, 0, 0, 0);
+  border: none;
 `;

@@ -4,7 +4,7 @@ export default function LogoutButton() {
   return (
     <Wrap>
       <img src="/src/assets/Logout.svg" alt="" />
-      <Text>로그아웃 하기</Text>
+      <Btn>로그아웃 하기</Btn>
     </Wrap>
   );
 }
@@ -22,8 +22,10 @@ const Wrap = styled.div`
   }
 `;
 
-const Text = styled.div`
+const Btn = styled.button`
   font-weight: 700;
   font-size: 24px;
   color: #ed2b2b;
+  background-color: rgba(0, 0, 0, 0);
+  border: none;
 `;
