@@ -24,7 +24,6 @@ const Wrap = styled.div`
 
 const Main = styled.div`
   padding-top: 62px;
-  height: 100%;
   display: flex;
   flex-direction: column;
   align-items: center;
