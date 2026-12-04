@@ -5,6 +5,7 @@ import Login from "./pages/Login";
 import Test from "./pages/Test";
 import Chatroom from "./pages/Chatroom";
 import My from "./pages/My";
+import Result from "./pages/Result";
 
 export default function App() {
   return (
@@ -16,10 +17,11 @@ export default function App() {
         <Route path="/My" element={<My />} />
         <Route path="/ChatbotProfile" element={<ChatbotProfile />} />
         <Route path="/Chatroom" element={<Chatroom />} />
+        <Route path="/Result" element={<Result />} />
       </Routes>
     </>
   );
 }
 
-// Login->Test->Home->Propfile->Chatroom
+// Login->Test->Result->Home->Propfile->Chatroom
 //                  ->Mypage
