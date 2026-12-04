@@ -18,6 +18,7 @@ const Wrap = styled.div`
   flex-direction: column;
   gap: 17px;
   margin: 0 16px 12px;
+  padding-bottom: 119px;
 `;
 
 const Text = styled.p`
