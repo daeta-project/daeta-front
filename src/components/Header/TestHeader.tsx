@@ -2,10 +2,10 @@ import styled from "@emotion/styled";
 
 export default function TestHeader() {
   return (
-    <Wrapper>
-      <img src="/src/assets/Test_left.svg" alt="" />
+    <Wrapper><Btn><img src="/src/assets/Test_left.svg" alt="" /></Btn>
+      
       <Title>전공 성향 테스트</Title>
-      <img src="/src/assets/right.svg" alt="" />
+      <Btn><img src="/src/assets/right.svg" alt="" /></Btn>
     </Wrapper>
   );
 }
@@ -33,3 +33,8 @@ const Title = styled.p`
   font-weight: 500;
   color: white;
 `;
+
+const Btn = styled.button`
+  background-color: rgba(0, 0, 0, 0);
+  border: none;
+`

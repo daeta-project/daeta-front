@@ -1,15 +1,5 @@
 @import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css");
-@font-face {
-  font-family: Pretendard;
-  font-weight: 500;
-  font-display: swap;
-  src:
-    local("Pretendard Medium"),
-    url(../../../packages/pretendard/dist/web/static/woff2/Pretendard-Medium.woff2)
-      format("woff2"),
-    url(../../../packages/pretendard/dist/web/static/woff/Pretendard-Medium.woff)
-      format("woff");
-}
+
 /*폰트*/
 
 body {

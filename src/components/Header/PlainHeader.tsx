@@ -3,8 +3,9 @@ import styled from "@emotion/styled";
 export default function PlainHeader() {
   return (
     <Wrapper>
-      <img src="/src/assets/left.svg" alt="" />
-      <img src="/src/assets/menu.svg" alt="" />
+      <Btn><img src="/src/assets/left.svg" alt="" /></Btn>
+      
+      <Btn><img src="/src/assets/menu.svg" alt="" /></Btn>
     </Wrapper>
   );
 }
@@ -27,3 +28,8 @@ const Wrapper = styled.div`
   left: 0;
   right: 0;
 `;
+
+const Btn = styled.button`
+  background-color: rgba(0, 0, 0, 0);
+  border: none;
+`

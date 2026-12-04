@@ -25,6 +25,7 @@ const Text = styled.p`
   color: white;
   font-weight: 500;
   font-size: 16px;
+  margin: 0;
 `;
 
 const Texts = styled.div`

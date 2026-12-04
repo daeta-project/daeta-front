@@ -4,9 +4,15 @@ import Char from "../Char";
 export default function ChatHeader() {
   return (
     <Wrapper>
-      <img src="/src/assets/left.svg" alt="" />
+      <Btn>
+        <img src="/src/assets/left.svg" alt="" />
+      </Btn>
+
       <Char ImgSrc="rsd" Text="야호" Progress={60} />
-      <img src="/src/assets/menu.svg" alt="" />
+
+      <Btn>
+        <img src="/src/assets/menu.svg" alt="" />
+      </Btn>
     </Wrapper>
   );
 }
@@ -27,4 +33,9 @@ const Wrapper = styled.div`
   top: 0;
   left: 0;
   right: 0;
+`;
+
+const Btn = styled.button`
+  background-color: rgba(0, 0, 0, 0);
+  border: none;
 `;

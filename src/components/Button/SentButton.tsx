@@ -1,10 +1,10 @@
 import styled from "@emotion/styled";
-import SentIcon from "/daeta-front/src/assets/sent.svg?react";
+import SentUrl from "../../assets/sent.svg"
 
 export default function SentButton() {
   return (
     <Btn>
-      <SentIcon />
+      <img src={SentUrl} />
     </Btn>
   );
 }
