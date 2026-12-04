@@ -2,6 +2,7 @@ import styled from "@emotion/styled";
 import TestHeader from "../components/Header/TestHeader";
 import CharProfileFrame from "../components/CharProfileFrame";
 import Ranking from "../components/Ranking";
+import CrownUrl from "../assets/crown.svg";
 
 export default function Result() {
   return (
@@ -11,7 +12,7 @@ export default function Result() {
         <Ranking />
         <List>
           <First>
-            <Crown src="/src/assets/crown.svg" alt="" />
+            <Crown src="CrownUrl" alt="" />
             <CharProfileFrame
               ImgSrc=" "
               name="ㅇㅇㅇ 선생님"
