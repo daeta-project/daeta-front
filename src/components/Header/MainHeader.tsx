@@ -7,15 +7,22 @@ export default function MainHeader() {
   const navigate = useNavigate();
 
   const GoMypage = async () => {
-    //네비게이션 위치
-    try {
-      const UserData = await UserAPI();
-      if (UserData) {
-        navigate("/my");
-      }
-    } catch (none) {
+    // 로그인 페이지로 보내는 함수
+    const GoToLogin = () => {
       alert("로그인 해주세요");
       navigate("/login");
+    };
+
+    try {
+      const UserData = await UserAPI();
+
+      if (!UserData) {
+        GoToLogin();
+        return;
+      }
+      navigate("/my");
+    } catch (error) {
+      GoToLogin();
     }
   };
 
