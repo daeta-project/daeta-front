@@ -29,6 +29,6 @@ const Wrapper = styled.div`
 `;
 
 const Main = styled.div`
-  padding-top: 44px;
+  padding-top: 62px;
   gap: 8px;
 `;
